@@ -29,24 +29,30 @@ Today I build tools to explain margin changes, check supplier records and flag p
 
 ## Selected projects
 
+<p>
 <a href="https://github.com/thauzer-dev/guardianpay-ai"><picture>
   <source media="(max-width: 700px)" srcset="assets/guardianpay-en-sm.svg">
   <img width="100%" src="assets/guardianpay-en.svg" alt="GuardianPay AI · Python · FastAPI · React. Agents check invoices, bank statements and supplier records for duplicates. A person approves each payment.">
 </picture></a>
+</p>
 
 Built with synthetic data for **GoHacks Talent 2026**.
 
+<p>
 <a href="https://github.com/thauzer-dev/Margin-Guardian"><picture>
   <source media="(max-width: 700px)" srcset="assets/margin-en-sm.svg">
   <img width="100%" src="assets/margin-en.svg" alt="Margin Guardian AI · Python · JavaScript. Breaks down margin changes by price, cost and product mix. Test discounts before changing your prices.">
 </picture></a>
+</p>
 
 [Try the discount calculator](https://thauzer.tech/#inicio)
 
+<p>
 <a href="https://github.com/thauzer-dev/Cadastrex"><picture>
   <source media="(max-width: 700px)" srcset="assets/cadastrex-en-sm.svg">
   <img width="100%" src="assets/cadastrex-en.svg" alt="Cadastrex · Python · Streamlit · SQLite. Checks Brazilian tax ID formats, looks up company records and flags discrepancies for review before export.">
 </picture></a>
+</p>
 
 <picture>
   <source media="(max-width: 700px)" srcset="assets/tools-en-sm.svg">

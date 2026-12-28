@@ -29,24 +29,30 @@ Hoje desenvolvo ferramentas para investigar variações de margem, conferir cada
 
 ## Projetos selecionados
 
+<p>
 <a href="https://github.com/thauzer-dev/guardianpay-ai"><picture>
   <source media="(max-width: 700px)" srcset="assets/guardianpay-sm.svg">
   <img width="100%" src="assets/guardianpay.svg" alt="GuardianPay AI · Python · FastAPI · React. Agentes cruzam notas fiscais, extratos e cadastros para identificar pagamentos duplicados. A aprovação é humana.">
 </picture></a>
+</p>
 
 Demonstração com dados sintéticos para o **GoHacks Talent 2026**.
 
+<p>
 <a href="https://github.com/thauzer-dev/Margin-Guardian"><picture>
   <source media="(max-width: 700px)" srcset="assets/margin-sm.svg">
   <img width="100%" src="assets/margin.svg" alt="Margin Guardian AI · Python · JavaScript. Separa o efeito de preço, custo e mix de produtos na margem. Permite simular descontos antes de alterar os preços.">
 </picture></a>
+</p>
 
 [Simular o efeito de um desconto](https://thauzer.tech/#inicio)
 
+<p>
 <a href="https://github.com/thauzer-dev/Cadastrex"><picture>
   <source media="(max-width: 700px)" srcset="assets/cadastrex-sm.svg">
   <img width="100%" src="assets/cadastrex.svg" alt="Cadastrex · Python · Streamlit · SQLite. Valida CPF e CNPJ, consulta registros de empresas e sinaliza divergências para revisão antes da exportação.">
 </picture></a>
+</p>
 
 <picture>
   <source media="(max-width: 700px)" srcset="assets/tools-sm.svg">
