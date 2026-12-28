@@ -7,42 +7,58 @@
   <img width="100%" src="assets/en-sinal.svg" alt="Enzo Thauzer — Data, Business Intelligence, Automation and AI. Fortaleza, Brazil.">
 </picture>
 
-[Portfolio](https://thauzer.tech/) · [LinkedIn](https://www.linkedin.com/in/enzothauzer/) · [Email](mailto:thauzeroficial@gmail.com) · [Static banner](assets/en-1.svg)
+[Portfolio](https://thauzer.tech/)　·　[LinkedIn](https://www.linkedin.com/in/enzothauzer/)　·　[Email](mailto:thauzeroficial@gmail.com)
 
-# Data Science, Analytics Engineering & Applied AI
+## Data Science, Analytics Engineering & Applied AI
 
-I study Data Science at the Federal University of Ceará (UFC) in Brazil. I started in business intelligence, tracking sales and after-sales performance. Today I build data pipelines, analytical models and AI agents to investigate margin erosion, inconsistent supplier records and duplicate payments.
+I study Data Science at the Federal University of Ceará in Brazil. At Grupo Linhares, I combined sales and after-sales data from BigQuery, Oracle and PostgreSQL and built Power BI dashboards to track revenue, margins and gross profit by store.
 
-## Experience at Grupo Linhares
+Today I build tools to explain margin changes, check supplier records and flag potential duplicate payments.
 
-I started as a BI intern and moved into data analysis. I combined data from BigQuery, Oracle and PostgreSQL, built Power BI models and wrote DAX measures to track revenue, gross profit and margins by store.
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/log-en-sm.svg">
+  <img width="100%" src="assets/log-en.svg" alt="2026 GoHacks Talent · GuardianPay AI · 2026 Data analytics · Grupo Linhares · 2025 BI internship · Grupo Linhares">
+</picture>
 
-<img width="100%" src="assets/impact-en.svg" alt="I cut data and report refresh time by 26% with RPA and reduced data consolidation time by more than 30% with Python.">
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/impact-en-sm.svg">
+  <img width="100%" src="assets/impact-en.svg" alt="At Grupo Linhares, I cut data and report refresh time by 26% with RPA and data consolidation time by over 30% with Python.">
+</picture>
 
-[Career history and results (in Portuguese)](https://thauzer.tech/#experiencia)
+[Work history and results (Portuguese)](https://thauzer.tech/#experiencia)
 
 ## Selected projects
 
-<a href="https://github.com/thauzer-dev/guardianpay-ai"><img width="100%" src="assets/guardianpay.svg" alt="GuardianPay AI"></a>
+<a href="https://github.com/thauzer-dev/guardianpay-ai"><picture>
+  <source media="(max-width: 700px)" srcset="assets/guardianpay-en-sm.svg">
+  <img width="100%" src="assets/guardianpay-en.svg" alt="GuardianPay AI · Python · FastAPI · React. Agents check invoices, bank statements and supplier records for duplicates. A person approves each payment.">
+</picture></a>
 
-Before a payment run, agents cross-check invoices, supplier records and bank statements for potential duplicates. Policy rules limit what agents can do, and a human approves payments. Built with synthetic data for **GoHacks Talent 2026**.
+Built with synthetic data for **GoHacks Talent 2026**.
 
-[View source · GuardianPay AI](https://github.com/thauzer-dev/guardianpay-ai)
+<a href="https://github.com/thauzer-dev/Margin-Guardian"><picture>
+  <source media="(max-width: 700px)" srcset="assets/margin-en-sm.svg">
+  <img width="100%" src="assets/margin-en.svg" alt="Margin Guardian AI · Python · JavaScript. Breaks down margin changes by price, cost and product mix. Test discounts before changing your prices.">
+</picture></a>
 
-<a href="https://github.com/thauzer-dev/Margin-Guardian"><img width="100%" src="assets/margin.svg" alt="Margin Guardian AI"></a>
+[Try the discount calculator](https://thauzer.tech/#inicio)
 
-**How much of a margin decline came from pricing?** The tool separates price, cost and product mix effects. Users can trace each contribution back to the underlying calculations and test a discount before changing prices.
+<a href="https://github.com/thauzer-dev/Cadastrex"><picture>
+  <source media="(max-width: 700px)" srcset="assets/cadastrex-en-sm.svg">
+  <img width="100%" src="assets/cadastrex-en.svg" alt="Cadastrex · Python · Streamlit · SQLite. Checks Brazilian tax ID formats, looks up company records and flags discrepancies for review before export.">
+</picture></a>
 
-[View source · Margin Guardian AI](https://github.com/thauzer-dev/Margin-Guardian) · [Try the discount calculator](https://thauzer.tech/#inicio)
-
-<a href="https://github.com/thauzer-dev/Cadastrex"><img width="100%" src="assets/cadastrex.svg" alt="Cadastrex"></a>
-
-The app checks Brazilian tax ID formats in supplier spreadsheets, looks up company records and flags discrepancies. Reviewers can trace changes back to their sources before exporting to Excel or CSV.
-
-[View source · Cadastrex](https://github.com/thauzer-dev/Cadastrex)
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/tools-en-sm.svg">
+  <img width="100%" src="assets/tools-en.svg" alt="Python, pandas, scikit-learn, BigQuery, PostgreSQL, Power BI, FastAPI, Git">
+</picture>
 
 <details>
-<summary><strong>More projects and tools</strong></summary>
+<summary><strong>Text version and more repositories</strong></summary>
+
+- [GuardianPay AI](https://github.com/thauzer-dev/guardianpay-ai) · Agents check invoices, bank statements and supplier records for duplicates. A person approves each payment.
+- [Margin Guardian AI](https://github.com/thauzer-dev/Margin-Guardian) · Breaks down margin changes by price, cost and product mix. Test discounts before changing your prices.
+- [Cadastrex](https://github.com/thauzer-dev/Cadastrex) · Checks Brazilian tax ID formats, looks up company records and flags discrepancies for review before export.
 
 - [Data Extract](https://github.com/thauzer-dev/Data-Extract---BigQuery---Oracle---Postgre) · SQL connections and queries for BigQuery, Oracle and PostgreSQL.
 - [System of Price](https://github.com/thauzer-dev/System-of-Price) · Store-level pricing based on costs, taxes and margins.
@@ -59,3 +75,5 @@ The app checks Brazilian tax ID formats in supplier spreadsheets, looks up compa
 - Data Engineer · DataCamp · In progress
 - Data Scientist · DataCamp · Nov 2026
 - Full Stack Development · Grau Técnico · Mar 2026
+
+<img width="100%" src="assets/terminal.svg" alt="">

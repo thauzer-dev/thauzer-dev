@@ -7,42 +7,58 @@
   <img width="100%" src="assets/sinal.svg" alt="Enzo Thauzer — Dados, Business Intelligence, Automação e IA. Fortaleza, Ceará.">
 </picture>
 
-[Portfólio](https://thauzer.tech/) · [LinkedIn](https://www.linkedin.com/in/enzothauzer/) · [Email](mailto:thauzeroficial@gmail.com) · [Capa estática](assets/1.svg)
+[Portfólio](https://thauzer.tech/)　·　[LinkedIn](https://www.linkedin.com/in/enzothauzer/)　·　[Email](mailto:thauzeroficial@gmail.com)
 
-# Ciência de Dados, Analytics Engineering e IA aplicada
+## Ciência de Dados, Analytics Engineering e IA aplicada
 
-Estudo Ciência de Dados na Universidade Federal do Ceará (UFC). Meu trabalho começou em inteligência de negócios, acompanhando vendas e pós-vendas. Hoje desenvolvo pipelines, modelos de dados e agentes de IA para investigar problemas como perda de margem, cadastros inconsistentes e pagamentos em duplicidade.
+Estudo Ciência de Dados na Universidade Federal do Ceará. No Grupo Linhares, integrei dados de vendas e pós-vendas de BigQuery, Oracle e PostgreSQL e criei painéis em Power BI para acompanhar receita, margem e lucro bruto por loja.
 
-## Experiência no Grupo Linhares
+Hoje desenvolvo ferramentas para investigar variações de margem, conferir cadastros e identificar pagamentos em duplicidade.
 
-Do estágio em BI à análise de dados, integrei bases de BigQuery, Oracle e PostgreSQL. Modelei os dados no Power BI e escrevi medidas em DAX para acompanhar receita, margem e lucro bruto por loja.
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/log-sm.svg">
+  <img width="100%" src="assets/log.svg" alt="2026 GoHacks Talent · GuardianPay AI · 2026 Análise de dados · Grupo Linhares · 2025 Estágio em BI · Grupo Linhares">
+</picture>
 
-<img width="100%" src="assets/impact.svg" alt="Com RPA, reduzi em 26% o tempo de atualização de bases e relatórios. Com Python, reduzi em mais de 30% o tempo de processamento na consolidação dos dados.">
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/impact-sm.svg">
+  <img width="100%" src="assets/impact.svg" alt="Grupo Linhares. RPA reduziu em 26% o tempo de atualização de bases e relatórios. Python reduziu em mais de 30% o tempo de consolidação.">
+</picture>
 
-[Ver trajetória e resultados](https://thauzer.tech/#experiencia)
+[Experiência e resultados](https://thauzer.tech/#experiencia)
 
 ## Projetos selecionados
 
-<a href="https://github.com/thauzer-dev/guardianpay-ai"><img width="100%" src="assets/guardianpay.svg" alt="GuardianPay AI"></a>
+<a href="https://github.com/thauzer-dev/guardianpay-ai"><picture>
+  <source media="(max-width: 700px)" srcset="assets/guardianpay-sm.svg">
+  <img width="100%" src="assets/guardianpay.svg" alt="GuardianPay AI · Python · FastAPI · React. Agentes cruzam notas fiscais, extratos e cadastros para identificar pagamentos duplicados. A aprovação é humana.">
+</picture></a>
 
-Antes de uma remessa, os agentes cruzam notas fiscais, dados de fornecedores e extratos para identificar possíveis duplicidades. Regras definem o que o sistema pode fazer e uma pessoa aprova o pagamento. Demonstração com dados sintéticos para o **GoHacks Talent 2026**.
+Demonstração com dados sintéticos para o **GoHacks Talent 2026**.
 
-[Ver código · GuardianPay AI](https://github.com/thauzer-dev/guardianpay-ai)
+<a href="https://github.com/thauzer-dev/Margin-Guardian"><picture>
+  <source media="(max-width: 700px)" srcset="assets/margin-sm.svg">
+  <img width="100%" src="assets/margin.svg" alt="Margin Guardian AI · Python · JavaScript. Separa o efeito de preço, custo e mix de produtos na margem. Permite simular descontos antes de alterar os preços.">
+</picture></a>
 
-<a href="https://github.com/thauzer-dev/Margin-Guardian"><img width="100%" src="assets/margin.svg" alt="Margin Guardian AI"></a>
+[Simular o efeito de um desconto](https://thauzer.tech/#inicio)
 
-**Quanto da queda de margem veio do preço?** O sistema separa os efeitos de preço, custo e mix de produtos. As regras de cálculo permitem conferir cada contribuição e simular um desconto antes de alterar a tabela de preços.
+<a href="https://github.com/thauzer-dev/Cadastrex"><picture>
+  <source media="(max-width: 700px)" srcset="assets/cadastrex-sm.svg">
+  <img width="100%" src="assets/cadastrex.svg" alt="Cadastrex · Python · Streamlit · SQLite. Valida CPF e CNPJ, consulta registros de empresas e sinaliza divergências para revisão antes da exportação.">
+</picture></a>
 
-[Ver código · Margin Guardian AI](https://github.com/thauzer-dev/Margin-Guardian) · [Simular desconto](https://thauzer.tech/#inicio)
-
-<a href="https://github.com/thauzer-dev/Cadastrex"><img width="100%" src="assets/cadastrex.svg" alt="Cadastrex"></a>
-
-Ao importar uma planilha de fornecedores, a aplicação valida a estrutura de CPF e CNPJ, consulta registros empresariais e sinaliza divergências. Quem revisa a base pode conferir a origem de cada alteração antes de exportar para Excel ou CSV.
-
-[Ver código · Cadastrex](https://github.com/thauzer-dev/Cadastrex)
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/tools-sm.svg">
+  <img width="100%" src="assets/tools.svg" alt="Python, pandas, scikit-learn, BigQuery, PostgreSQL, Power BI, FastAPI, Git">
+</picture>
 
 <details>
-<summary><strong>Outros projetos e ferramentas</strong></summary>
+<summary><strong>Projetos em texto e outros repositórios</strong></summary>
+
+- [GuardianPay AI](https://github.com/thauzer-dev/guardianpay-ai) · Agentes cruzam notas fiscais, extratos e cadastros para identificar pagamentos duplicados. A aprovação é humana.
+- [Margin Guardian AI](https://github.com/thauzer-dev/Margin-Guardian) · Separa o efeito de preço, custo e mix de produtos na margem. Permite simular descontos antes de alterar os preços.
+- [Cadastrex](https://github.com/thauzer-dev/Cadastrex) · Valida CPF e CNPJ, consulta registros de empresas e sinaliza divergências para revisão antes da exportação.
 
 - [Data Extract](https://github.com/thauzer-dev/Data-Extract---BigQuery---Oracle---Postgre) · Conexões e consultas SQL para BigQuery, Oracle e PostgreSQL.
 - [System of Price](https://github.com/thauzer-dev/System-of-Price) · Precificação por loja com custos, impostos e margens.
@@ -59,3 +75,5 @@ Ao importar uma planilha de fornecedores, a aplicação valida a estrutura de CP
 - Data Engineer · DataCamp · em andamento
 - Data Scientist · DataCamp · nov/2026
 - Programador Full Stack · Grau Técnico · mar/2026
+
+<img width="100%" src="assets/terminal.svg" alt="">
