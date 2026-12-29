@@ -1,85 +1,34 @@
-**Português** · [Read in English](README.en.md)
-
-<picture>
-  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/mobile-static.svg">
-  <source media="(max-width: 700px)" srcset="assets/mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/1.svg">
-  <img width="100%" src="assets/sinal.svg" alt="Enzo Thauzer — Dados, Business Intelligence, Automação e IA. Fortaleza, Ceará.">
-</picture>
-
-[Portfólio](https://thauzer.tech/)　·　[LinkedIn](https://www.linkedin.com/in/enzothauzer/)　·　[Email](mailto:thauzeroficial@gmail.com)
-
-## Ciência de Dados, Analytics Engineering e IA aplicada
-
-Estudo Ciência de Dados na Universidade Federal do Ceará. No Grupo Linhares, integrei dados de vendas e pós-vendas de BigQuery, Oracle e PostgreSQL e criei painéis em Power BI para acompanhar receita, margem e lucro bruto por loja.
-
-Hoje desenvolvo ferramentas para investigar variações de margem, conferir cadastros e identificar pagamentos em duplicidade.
-
-<picture>
-  <source media="(max-width: 700px)" srcset="assets/log-sm.svg">
-  <img width="100%" src="assets/log.svg" alt="2026 GoHacks Talent · GuardianPay AI · 2026 Análise de dados · Grupo Linhares · 2025 Estágio em BI · Grupo Linhares">
-</picture>
-
-<picture>
-  <source media="(max-width: 700px)" srcset="assets/impact-sm.svg">
-  <img width="100%" src="assets/impact.svg" alt="Grupo Linhares. RPA reduziu em 26% o tempo de atualização de bases e relatórios. Python reduziu em mais de 30% o tempo de consolidação.">
-</picture>
-
-[Experiência e resultados](https://thauzer.tech/#experiencia)
-
-## Projetos selecionados
+<p align="right"><a href="README.en.md">English</a></p>
 
 <p>
-<a href="https://github.com/thauzer-dev/guardianpay-ai"><picture>
-  <source media="(max-width: 700px)" srcset="assets/guardianpay-sm.svg">
-  <img width="100%" src="assets/guardianpay.svg" alt="GuardianPay AI · Python · FastAPI · React. Agentes cruzam notas fiscais, extratos e cadastros para identificar pagamentos duplicados. A aprovação é humana.">
-</picture></a>
+<a href="https://thauzer.tech/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark) and (max-width: 480px)" srcset="profile/cards/pt-capa-escuro-celular-parada.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-capa-escuro-medio-parada.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="profile/cards/pt-capa-escuro-desktop-parada.svg"><source media="(prefers-reduced-motion: reduce) and (max-width: 480px)" srcset="profile/cards/pt-capa-claro-celular-parada.svg"><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="profile/cards/pt-capa-claro-medio-parada.svg"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/pt-capa-claro-desktop-parada.svg"><source media="(prefers-color-scheme: dark) and (max-width: 480px)" srcset="profile/cards/pt-capa-escuro-celular.svg"><source media="(prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-capa-escuro-medio.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/pt-capa-escuro-desktop.svg"><source media="(max-width: 480px)" srcset="profile/cards/pt-capa-claro-celular.svg"><source media="(max-width: 1011px)" srcset="profile/cards/pt-capa-claro-medio.svg"><img width="100%" src="profile/cards/pt-capa-claro-desktop.svg" alt="Enzo Thauzer. Ciência de Dados, Analytics Engineering e IA Aplicada. Fortaleza, Brasil."></picture></a>
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-sobre-escuro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="profile/cards/pt-sobre-escuro-parada.svg"><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="profile/cards/pt-sobre-claro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/pt-sobre-claro-parada.svg"><source media="(prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-sobre-escuro-cel.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/pt-sobre-escuro.svg"><source media="(max-width: 1011px)" srcset="profile/cards/pt-sobre-claro-cel.svg"><img width="100%" src="profile/cards/pt-sobre-claro.svg" alt="Sobre, em formato de git log. cursando Ciência de Dados na UFC (em curso); GuardianPay AI: agentes para o GoHacks Talent (nov 2026); concluí a trilha Data Scientist, DataCamp (nov 2026); RPA: 26% menos tempo para atualizar bases (Grupo Linhares); Python: mais de 30% menos tempo para consolidar (Grupo Linhares); init: de Estagiário a Analista de Dados (2025 a 2026)."></picture>
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-stack-escuro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="profile/cards/pt-stack-escuro-parada.svg"><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="profile/cards/pt-stack-claro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/pt-stack-claro-parada.svg"><source media="(prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-stack-escuro-cel.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/pt-stack-escuro.svg"><source media="(max-width: 1011px)" srcset="profile/cards/pt-stack-claro-cel.svg"><img width="100%" src="profile/cards/pt-stack-claro.svg" alt="Ferramentas: Python, SQL, pandas, NumPy, BigQuery, PostgreSQL, Oracle, RPA, Power BI, Excel, Plotly, sklearn, FastAPI, Streamlit, React, TypeScript."></picture>
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-numeros-escuro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="profile/cards/pt-numeros-escuro-parada.svg"><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="profile/cards/pt-numeros-claro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/pt-numeros-claro-parada.svg"><source media="(prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-numeros-escuro-cel.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/pt-numeros-escuro.svg"><source media="(max-width: 1011px)" srcset="profile/cards/pt-numeros-claro-cel.svg"><img width="50%" src="profile/cards/pt-numeros-claro.svg" alt="Números públicos no GitHub: 63 commits, 11 repos, 5 linguagens."></picture><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-linguagens-escuro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="profile/cards/pt-linguagens-escuro-parada.svg"><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="profile/cards/pt-linguagens-claro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/pt-linguagens-claro-parada.svg"><source media="(prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-linguagens-escuro-cel.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/pt-linguagens-escuro.svg"><source media="(max-width: 1011px)" srcset="profile/cards/pt-linguagens-claro-cel.svg"><img width="50%" src="profile/cards/pt-linguagens-claro.svg" alt="Linguagens nos repositórios públicos: Python 80%, HTML 9%, TypeScript 7%, JavaScript 2%, CSS 2%."></picture>
+<a href="https://github.com/thauzer-dev/guardianpay-ai"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-caso-escuro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="profile/cards/pt-caso-escuro-parada.svg"><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="profile/cards/pt-caso-claro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/pt-caso-claro-parada.svg"><source media="(prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-caso-escuro-cel.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/pt-caso-escuro.svg"><source media="(max-width: 1011px)" srcset="profile/cards/pt-caso-claro-cel.svg"><img width="100%" src="profile/cards/pt-caso-claro.svg" alt="Caso de demonstração do GuardianPay AI: título de R$ 48.380 com nota fiscal de R$ 4.838. O sistema tira o pagamento do lote e chama uma pessoa."></picture></a>
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-projetos-escuro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="profile/cards/pt-projetos-escuro-parada.svg"><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="profile/cards/pt-projetos-claro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/pt-projetos-claro-parada.svg"><source media="(prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-projetos-escuro-cel.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/pt-projetos-escuro.svg"><source media="(max-width: 1011px)" srcset="profile/cards/pt-projetos-claro-cel.svg"><img width="100%" src="profile/cards/pt-projetos-claro.svg" alt="Projetos"></picture>
+<a href="https://github.com/thauzer-dev/guardianpay-ai"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-projeto-guardianpay-escuro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="profile/cards/pt-projeto-guardianpay-escuro-parada.svg"><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="profile/cards/pt-projeto-guardianpay-claro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/pt-projeto-guardianpay-claro-parada.svg"><source media="(prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-projeto-guardianpay-escuro-cel.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/pt-projeto-guardianpay-escuro.svg"><source media="(max-width: 1011px)" srcset="profile/cards/pt-projeto-guardianpay-claro-cel.svg"><img width="50%" src="profile/cards/pt-projeto-guardianpay-claro.svg" alt="GuardianPay AI. Agentes que conferem pagamentos com notas e cadastros e levam as divergências a uma pessoa."></picture></a><a href="https://github.com/thauzer-dev/Margin-Guardian"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-projeto-margin-escuro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="profile/cards/pt-projeto-margin-escuro-parada.svg"><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="profile/cards/pt-projeto-margin-claro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/pt-projeto-margin-claro-parada.svg"><source media="(prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-projeto-margin-escuro-cel.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/pt-projeto-margin-escuro.svg"><source media="(max-width: 1011px)" srcset="profile/cards/pt-projeto-margin-claro-cel.svg"><img width="50%" src="profile/cards/pt-projeto-margin-claro.svg" alt="Margin Guardian. Mostra quanto preço, custo e mix pesaram em uma queda de margem."></picture></a>
+<a href="https://github.com/thauzer-dev/Cadastrex"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-projeto-cadastrex-escuro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="profile/cards/pt-projeto-cadastrex-escuro-parada.svg"><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="profile/cards/pt-projeto-cadastrex-claro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/pt-projeto-cadastrex-claro-parada.svg"><source media="(prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-projeto-cadastrex-escuro-cel.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/pt-projeto-cadastrex-escuro.svg"><source media="(max-width: 1011px)" srcset="profile/cards/pt-projeto-cadastrex-claro-cel.svg"><img width="50%" src="profile/cards/pt-projeto-cadastrex-claro.svg" alt="Cadastrex. Confere CPF e CNPJ em planilhas e separa o que precisa de revisão."></picture></a><a href="https://github.com/thauzer-dev/Kanban"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-projeto-kanban-escuro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="profile/cards/pt-projeto-kanban-escuro-parada.svg"><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="profile/cards/pt-projeto-kanban-claro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/pt-projeto-kanban-claro-parada.svg"><source media="(prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-projeto-kanban-escuro-cel.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/pt-projeto-kanban-escuro.svg"><source media="(max-width: 1011px)" srcset="profile/cards/pt-projeto-kanban-claro-cel.svg"><img width="50%" src="profile/cards/pt-projeto-kanban-claro.svg" alt="Kanban. Quadro de tarefas que roda no navegador e guarda o histórico."></picture></a>
+<a href="https://thauzer.tech/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-link-portfolio-escuro-cel.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/pt-link-portfolio-escuro.svg"><source media="(max-width: 1011px)" srcset="profile/cards/pt-link-portfolio-claro-cel.svg"><img width="25%" src="profile/cards/pt-link-portfolio-claro.svg" alt="Portfólio"></picture></a><a href="https://github.com/thauzer-dev"><picture><source media="(prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-link-github-escuro-cel.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/pt-link-github-escuro.svg"><source media="(max-width: 1011px)" srcset="profile/cards/pt-link-github-claro-cel.svg"><img width="25%" src="profile/cards/pt-link-github-claro.svg" alt="GitHub"></picture></a><a href="https://www.linkedin.com/in/enzothauzer/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-link-linkedin-escuro-cel.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/pt-link-linkedin-escuro.svg"><source media="(max-width: 1011px)" srcset="profile/cards/pt-link-linkedin-claro-cel.svg"><img width="25%" src="profile/cards/pt-link-linkedin-claro.svg" alt="LinkedIn"></picture></a><a href="mailto:thauzeroficial@gmail.com"><picture><source media="(prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-link-email-escuro-cel.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/pt-link-email-escuro.svg"><source media="(max-width: 1011px)" srcset="profile/cards/pt-link-email-claro-cel.svg"><img width="25%" src="profile/cards/pt-link-email-claro.svg" alt="E-mail"></picture></a>
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-final-escuro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="profile/cards/pt-final-escuro-parada.svg"><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="profile/cards/pt-final-claro-cel-parada.svg"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/pt-final-claro-parada.svg"><source media="(prefers-color-scheme: dark) and (max-width: 1011px)" srcset="profile/cards/pt-final-escuro-cel.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/pt-final-escuro.svg"><source media="(max-width: 1011px)" srcset="profile/cards/pt-final-claro-cel.svg"><img width="100%" src="profile/cards/pt-final-claro.svg" alt="git push origin main. Everything up-to-date."></picture>
 </p>
-
-Demonstração com dados sintéticos para o **GoHacks Talent 2026**.
-
-<p>
-<a href="https://github.com/thauzer-dev/Margin-Guardian"><picture>
-  <source media="(max-width: 700px)" srcset="assets/margin-sm.svg">
-  <img width="100%" src="assets/margin.svg" alt="Margin Guardian AI · Python · JavaScript. Separa o efeito de preço, custo e mix de produtos na margem. Permite simular descontos antes de alterar os preços.">
-</picture></a>
-</p>
-
-[Simular o efeito de um desconto](https://thauzer.tech/#inicio)
-
-<p>
-<a href="https://github.com/thauzer-dev/Cadastrex"><picture>
-  <source media="(max-width: 700px)" srcset="assets/cadastrex-sm.svg">
-  <img width="100%" src="assets/cadastrex.svg" alt="Cadastrex · Python · Streamlit · SQLite. Valida CPF e CNPJ, consulta registros de empresas e sinaliza divergências para revisão antes da exportação.">
-</picture></a>
-</p>
-
-<picture>
-  <source media="(max-width: 700px)" srcset="assets/tools-sm.svg">
-  <img width="100%" src="assets/tools.svg" alt="Python, pandas, scikit-learn, BigQuery, PostgreSQL, Power BI, FastAPI, Git">
-</picture>
 
 <details>
-<summary><strong>Projetos em texto e outros repositórios</strong></summary>
+<summary>Ler em texto</summary>
 
-- [GuardianPay AI](https://github.com/thauzer-dev/guardianpay-ai) · Agentes cruzam notas fiscais, extratos e cadastros para identificar pagamentos duplicados. A aprovação é humana.
-- [Margin Guardian AI](https://github.com/thauzer-dev/Margin-Guardian) · Separa o efeito de preço, custo e mix de produtos na margem. Permite simular descontos antes de alterar os preços.
-- [Cadastrex](https://github.com/thauzer-dev/Cadastrex) · Valida CPF e CNPJ, consulta registros de empresas e sinaliza divergências para revisão antes da exportação.
+- Graduação em Ciência de Dados, UFC (em curso)
+- Trilha Data Engineer, DataCamp (em curso)
+- Trilha Data Scientist, DataCamp (nov 2026)
+- GoHacks Talent, com o GuardianPay AI (nov 2026)
+- Analista de Dados, Grupo Linhares (2026): integrei BigQuery, Oracle e PostgreSQL e montei painéis em Power BI para acompanhar cada loja
+- Formação Full Stack, Grau Técnico (mar 2026)
+- Estagiário de Negócios, Grupo Linhares (2025)
 
-- [Data Extract](https://github.com/thauzer-dev/Data-Extract---BigQuery---Oracle---Postgre) · Conexões e consultas SQL para BigQuery, Oracle e PostgreSQL.
-- [System of Price](https://github.com/thauzer-dev/System-of-Price) · Precificação por loja com custos, impostos e margens.
-- [RPA Archives](https://github.com/thauzer-dev/RPA---Archives) e [RPA Fonts](https://github.com/thauzer-dev/RPA---FONTS) · Automação de arquivos com registros de execução.
-- [Blue Print](https://github.com/thauzer-dev/Blue-Print) e [Kanban](https://github.com/thauzer-dev/Kanban) · Interfaces em HTML, CSS e JavaScript.
+- [GuardianPay AI](https://github.com/thauzer-dev/guardianpay-ai): Agentes que conferem pagamentos com notas e cadastros e levam as divergências a uma pessoa.
+- [Margin Guardian](https://github.com/thauzer-dev/Margin-Guardian): Mostra quanto preço, custo e mix pesaram em uma queda de margem.
+- [Cadastrex](https://github.com/thauzer-dev/Cadastrex): Confere CPF e CNPJ em planilhas e separa o que precisa de revisão.
+- [Kanban](https://github.com/thauzer-dev/Kanban): Quadro de tarefas que roda no navegador e guarda o histórico.
 
-**Análise e modelagem** · Python, pandas, NumPy, scikit-learn, Plotly, Power BI, DAX e Excel.
+Python, SQL, pandas, NumPy, BigQuery, PostgreSQL, Oracle, RPA, Power BI, Excel, Plotly, scikit-learn, FastAPI, Streamlit, React, TypeScript.
 
 </details>
-
-## Formação
-
-- Ciência de Dados · Universidade Federal do Ceará · em andamento
-- Data Engineer · DataCamp · em andamento
-- Data Scientist · DataCamp · nov/2026
-- Programador Full Stack · Grau Técnico · mar/2026
-
-<img width="100%" src="assets/terminal.svg" alt="">
